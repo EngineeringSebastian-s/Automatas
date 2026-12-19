@@ -1,19 +1,26 @@
 package Bean;
 
 public enum GraphvizColor {
-    RED("red"), LIGHT_RED("lightcoral"),
-    BLUE("blue"), LIGHT_BLUE("lightblue"),
-    GREEN("green"), LIGHT_GREEN("lightgreen"),
-    YELLOW("yellow"), LIGHT_YELLOW("lightyellow"),
+    RED("red"),
+    LIGHT_RED("lightcoral"),
+    BLUE("blue"),
+    LIGHT_BLUE("lightblue"),
+    GREEN("green"),
+    LIGHT_GREEN("lightgreen"),
+    YELLOW("yellow"),
+    LIGHT_YELLOW("lightyellow"),
     ORANGE("orange"),
     PURPLE("purple"),
     PINK("pink"),
     BLACK("black"),
     WHITE("white"),
-    GRAY("gray"), LIGHT_GRAY("lightgray"),
+    GRAY("gray"),
+    LIGHT_GRAY("lightgray"),
     BROWN("brown"),
-    CYAN("cyan"), LIGHT_CYAN("lightcyan"),
-    MAGENTA("magenta"), LIGHT_MAGENTA("violet");
+    CYAN("cyan"),
+    LIGHT_CYAN("lightcyan"),
+    MAGENTA("magenta"),
+    LIGHT_MAGENTA("violet");
 
     private final String colorName;
 
@@ -34,4 +41,3 @@ public enum GraphvizColor {
         throw new IllegalArgumentException("Color no soportado: " + color);
     }
 }
-

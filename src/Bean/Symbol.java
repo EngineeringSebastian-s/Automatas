@@ -26,5 +26,4 @@ public class Symbol {
     public String getColor() {
         return color.getColor();
     }
-
 }

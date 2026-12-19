@@ -1,20 +1,21 @@
 import Bean.Node;
 import Bean.Symbol;
+
 import Logic.Automaton;
+
 import View.Menu;
 
 import java.util.ArrayList;
 import java.util.List;
 
-
 public class Main {
     public static void main(String[] args) {
 
         List<Symbol> symbols = new ArrayList<Symbol>();
-        symbols.add(new Symbol('a',"red"));
-        symbols.add(new Symbol('b',"blue"));
+        symbols.add(new Symbol('a', "red"));
+        symbols.add(new Symbol('b', "blue"));
 
-        //initializeNodes
+        // initializeNodes
         Node q0 = new Node("Q0", true, false);
         Node q1 = new Node("Q1", false, true);
         Node q2 = new Node("Q2", false, false);
